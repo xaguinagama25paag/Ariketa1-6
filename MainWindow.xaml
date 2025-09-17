@@ -1,0 +1,18 @@
+﻿<Window x:Class="Ariketa1_6.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ariketa1_6"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox HorizontalAlignment="Center" Margin="0,164,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" KeyDown="KeyDown1" Tag="0" Name="bat"/>
+        <TextBox HorizontalAlignment="Center" Margin="0,198,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" KeyDown="KeyDown2" Tag="1" Name="bi"/>
+        <TextBox HorizontalAlignment="Center" Margin="0,228,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" KeyDown="KeyDown3" Tag="2" Name="hiru"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,116,0,0" TextWrapping="Wrap" Text="Escribe un texto" VerticalAlignment="Top" FontWeight="Bold" FontSize="20"/>
+        <Button Content="Limpiar" HorizontalAlignment="Left" Margin="325,276,0,0" VerticalAlignment="Top" Click="Limpia"/>
+        <Button Content="Salir" HorizontalAlignment="Left" Margin="436,276,0,0" VerticalAlignment="Top" Click="Sal"/>
+
+    </Grid>
+</Window>
